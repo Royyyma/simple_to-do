@@ -2,3 +2,7 @@
 "debug/" 
 "*.o" 
 "Makefile" 
+"release/" 
+"debug/" 
+"*.o" 
+"Makefile" 
